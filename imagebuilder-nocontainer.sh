@@ -22,5 +22,6 @@ mkdir -p tmp
 echo "Starting build"
 make image PROFILE="$IMGBLDR_PROFILE" FILES="$MYFILES" PACKAGES="${PACKAGES[*]}"
 echo "Done."
+echo "File location: $(basename $IMGBLDR_PROFILE .tar.zst)/bin/targets/x86/64"
 EOF
 )

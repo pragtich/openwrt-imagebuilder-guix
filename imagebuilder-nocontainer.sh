@@ -1,6 +1,6 @@
 #!/bin/bash
 
-REL="25.12.4"
+REL="25.12.7"
 ARCH="x86"
 VARIANT="64"
 export IMGBLDR_FN="openwrt-imagebuilder-${REL}-${ARCH}-${VARIANT}.Linux-${ARCH}_${VARIANT}.tar.zst"
